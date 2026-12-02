@@ -1,8 +1,6 @@
 ---
 pagetitle: "Abdel-aziz Harane Abounounou"
-description: "Ingénieur ML/NLP, fondateur de Chad AI Network."
 description: "Abdel-aziz Harane Abounounou, Ingénieur ML/NLP, fondateur de Chad AI Network et travaillant sur Kalam-na (16 dialectes sara), Transformers géométriques, Chad Research Portal et IndabaX Chad."
-
 ---
 
 ```{=html}

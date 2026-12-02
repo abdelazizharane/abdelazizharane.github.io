@@ -1074,7 +1074,9 @@ function Pandoc(doc)
     if not cited then
       doc:walk({ Cite = function() cited = true end })
     end
-    if not cited then
+    -- Un brouillon (draft: true) arrive ici sans son texte (Quarto le vide au rendu du site) :
+    -- on ne peut donc pas y chercher les citations. Le contrôle se fera à la publication.
+    if not cited and not (fm.draft == true or fm.draft == "true") then
       fail(ctx, "l'essai ne cite aucune source : citer dans le texte avec [@cle] (clés de sources.bib) ou lister des sources avec `nocite:`")
     end
   end
