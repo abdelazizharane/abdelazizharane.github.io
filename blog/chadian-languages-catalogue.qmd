@@ -2,7 +2,7 @@
 title: "127 langues : familles, territoires, vitalité (comment le catalogue de projet Kalam-na a été construit)"
 description: "Combien de langues compte le Tchad, à quelles familles appartiennent-elles, où se parlent-elles, lesquelles sont menacées, et  que savons-nous vraiment de chacune ? Un état des lieux du catalogue, famille par famille, avec ses sources et ses limites."
 
-type: Article
+type: note
 lang: fr
 date: 2025-12-20
 categories: [Données, Langues tchadiennes, Linguistique]
