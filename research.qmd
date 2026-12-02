@@ -5,7 +5,6 @@ description: "Axes de recherche d'Abdel-aziz Harane : apprentissage automatique 
 ---
 
 ```{=html}
-<!-- Page écrite en français ; les autres langues sont traduites automatiquement. -->
 <div class="page page-wide">
 
 <div class="visually-hidden" role="heading" aria-level="1">Recherche</div>

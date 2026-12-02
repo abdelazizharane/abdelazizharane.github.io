@@ -1,11 +1,13 @@
 ---
 pagetitle: "Abdel-aziz Harane Abounounou"
 description: "Ingénieur ML/NLP, fondateur de Chad AI Network."
+description: "Abdel-aziz Harane Abounounou, Ingénieur ML/NLP, fondateur de Chad AI Network et travaillant sur Kalam-na (16 dialectes sara), Transformers géométriques, Chad Research Portal et IndabaX Chad."
+
 ---
 
 ```{=html}
 <div class="home-layout">
-  <div class="home-side-slot" aria-hidden="true"></div>  <!-- réserve la colonne gauche quand le profil est fixé -->
+  <div class="home-side-slot" aria-hidden="true"></div>
   <div class="home-side">
     <img class="hp-photo" src="assets/img/AbdelH-600.webp" srcset="assets/img/AbdelH-360.webp 360w, assets/img/AbdelH-600.webp 600w" sizes="(max-width: 999px) 168px, 240px" width="600" height="600" alt="Portrait d'Abdel-aziz Harane Abounounou" fetchpriority="high" decoding="async">
     <h1 class="hp-name" id="home-name">Abdel-aziz Harane Abounounou</h1>
@@ -20,28 +22,22 @@ description: "Ingénieur ML/NLP, fondateur de Chad AI Network."
 
   <div class="home-main home-text">
     <section aria-label="Présentation">
-      <p class="hp-lead">Je suis ingénieur NLP et fondateur de Chad AI Network. Mes travaux portent sur le traitement automatique de la parole et des langues à tradition orale : des langues tonales, peu standardisées à l'écrit, marquées par une forte variation dialectale, et presque absentes des données sur lesquelles reposent les modèles actuels.</p>
-      <p>Le Tchad, avec ses 123 langues autochtones, est mon terrain principal. Il pose une question qui dépasse largement ses frontières : que faut-il changer dans nos architectures pour apprendre efficacement lorsque les données sont quasi inexistantes, que l'orthographe est instable et que la variation est la règle plutôt que l'exception ?</p>
-      <p>En parallèle, je mène une recherche plus fondamentale sur les limites des Transformers, conçus (à priori) pour des langues riches en données écrites. J'explore d'autres géométries pour représenter la parole. En l'occurrence la géométrie non euclidienne.</p>
+      <p class="hp-lead">Je suis ingénieur en apprentissage automatique et chercheur en traitement automatique des langues (NLP) et fondateur de **[Chad AI Network](https://chadainetwork.org)**. Mes travaux portent sur le traitement automatique de la parole et des langues (pour certaines à tradition orale) tchadiennes.</p>
+      <p>En effet, l’attention des Transformers classiques place tout dans un espace plat. D'où, je travaille sur des modèles définis sur des variétés riemanniennes et hyperboliques (la géométrie non euclidienne), dont la géométrie s’adapte à ce que la langue et la parole ont de hiérarchique et de variable d’un dialecte à l’autre. </p>
+      <p> Par aillers, checker <strong><a href="https://kalam-na.org">Kalam-na</a></strong> sur les langues du Tchad ainsi que l’<a href="https://kalam-na.org/langues.html">Atlas linguistique du Tchad</a> qui recense les langues du pays, leur localisation, leur vitalité et leur nombre approximatif de locuteurs.</p>
+      <p class="hp-note">Ici, je partage ce que j’apprends en le faisant : des <a href="blog/index.html">tutoriels et notes</a> sur l'IA et le génie logiciel et des <a href="essais/index.html">essais</a> sur notre monde.</p>
     </section>
-
-    <section aria-labelledby="motive">
-      <h2 id="motive">Pourquoi je fais ce travail</h2>
-      <p>Aujourd'hui, une machine peut converser dans une centaine de langues. Presque aucune des langues parlées au quotidien au Tchad n'en fait partie.</p>
-      <p>Ce n'est pas un détail technique. Quand une langue n'existe pas pour les machines, ceux qui la parlent doivent passer par une autre langue pour accéder au savoir, aux services, à l'administration, et demain à tout ce que l'intelligence artificielle va transformer. Cet écart se creuse à chaque nouvelle génération de modèles.</p>
-      <p>Ce qui m'obsède, c'est que ce problème n'est pas seulement une injustice. C'est aussi l'aveu d'une faiblesse scientifique. Des modèles qui ont besoin de milliards de mots écrits pour apprendre une langue ne comprennent pas vraiment le langage. Un enfant de Sarh apprend le ngambay sans avoir jamais lu une seule ligne. Tant que nos systèmes n'en sont pas capables, ils restent incomplets.</p>
-      <p>Les langues du Tchad ne sont donc pas un cas marginal à traiter après les autres : c'est là que se joue la prochaine avancée de l'intelligence artificielle. Je veux que cette avancée soit pensée, construite et signée ici, à N'Djamena, au niveau des meilleurs laboratoires du monde.</p>
+    
+    <!--
+    <section aria-labelledby="motive"> id travaux
     </section>
+    -->
 
-    <section aria-labelledby="principes">
-      <h2 id="principes">Mes principes</h2>
-      <ol class="hp-principles">
-        <li><h3>Les problèmes difficiles sont ici</h3><p>Travailler depuis le Tchad n'est pas un handicap à compenser : c'est un accès direct à des questions que les grands corpus masquent.</p></li>
-        <li><h3>Une langue n'a pas besoin d'être écrite pour compter</h3><p>La parole est la langue. Je refuse de construire des systèmes qui exigent d'abord un texte que des millions de personnes n'ont jamais eu besoin d'écrire.</p></li>
-        <li><h3>Résoudre plutôt qu'adapter</h3><p>Ajuster à la marge un modèle conçu pour l'anglais ne suffit pas. Quand l'architecture échoue, c'est l'architecture qu'il faut repenser.</p></li>
-        <li><h3>Celui qui parle décide</h3><p>Une voix enregistrée appartient d'abord à celui qui l'a prêtée. Les communautés gardent la maîtrise de leurs données, de leur usage et de ce qui en revient.</p></li>
-        <li><h3>Le travail doit survivre à son auteur</h3><p>Chaque étape est documentée, chaque résultat est vérifiable et chaque compétence est transmise, pour que d'autres reprennent ce travail et aillent plus loin que moi.</p></li>
-      </ol>
+
+    <section aria-labelledby="principes"> <!--communaute-->
+      <h2 id="principes">Communauté</h2>
+      <p>J’ai fondé <a href="https://chadainetwork.org" target="_blank" rel="noopener">**Chad AI Network**</a>, qui réunit plus de 200 membres et IndabaX Chad, dont la première édition s’est tenue à N’Djaména (Tchad) en octobre 2024. Plus de 350 personnes ont été reunies, ... ont pu, donc partagé des expériences, collaboré et mentoré...</p>
+      <p>Au <a href="https://deeplearningindaba.com" target="_blank" rel="noopener">Deep Learning Indaba</a>, j’ai été bénévole en 2024, évaluateur des candidatures en 2025, puis des candidatures et des posters en 2026. En même temps, j’ai été finaliste du <a href="medias.html#distinctions">Wangari Maathai Impact Award 2026 & Africa AI 100</a> pour Kalam-na et Chad AI Network.</p>     
     </section>
   </div>
 </div>

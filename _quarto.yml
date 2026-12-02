@@ -43,8 +43,8 @@ website:
         href: blog/index.qmd
       - text: "Médias"
         href: medias.qmd
-      - text: "CV"
-        href: cv.qmd
+     # - text: "CV"
+      #  href: cv.qmd
   # Recherche plein texte : l'index search.json sert à la recherche des pages Blog et Essais.
   search:
     location: navbar

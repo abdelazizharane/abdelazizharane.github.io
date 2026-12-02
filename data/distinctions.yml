@@ -1,6 +1,6 @@
 # Distinctions une entrée par prix ou distinction.
 #   title        nom du prix
-#   rang         résultat (ex. « Finaliste (runner-up) », « Lauréat »)
+#   rang         résultat (...« Finaliste (runner-up) », « Lauréat »)
 #   org          organisation qui le décerne
 #   annee        année
 #   annonce      date de l'annonce (facultatif, AAAA-MM-JJ, entre guillemets)
@@ -22,3 +22,14 @@
       url: "https://deeplearningindaba.com/blog/2026/07/2026-awards-announcement/"
     - label: "Tech Review Africa — ouverture du Deep Learning Indaba 2026"
       url: "https://techreviewafrica.com/news/6594/deep-learning-indaba-2026-opens-in-nigeria-with-focus-on-sovereign-intelligence-and-african-ai-innovation"
+
+
+- title: "Africa AI 100"
+  org: "Oxford Global Think Tank"
+  annee: "2026"
+  annonce: "2026-11-03"
+  lieu: "Abuja, Nigeria"
+  description: "The People Shaping Africa’s Intelligent Future"
+  liens:
+    - label: "This inaugural OGTT Africa AI 100 follows the people."
+      url: "https://www.oxfordthinktank.org/publications/africa-ai-100-2026"

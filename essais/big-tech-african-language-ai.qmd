@@ -6,6 +6,7 @@ lang: fr
 date: 2025-03-08
 date-modified: 2026-10-26
 categories: [Souveraineté numérique, Langues africaines]
+draft: true
 featured: true
 bibliography: sources-big-tech.bib
 aliases:
