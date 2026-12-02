@@ -1,8 +1,6 @@
 project:
   type: website
   output-dir: _site
-  # Les dossiers/fichiers dont le nom commence par "_" (ex. blog/_modeles/)
-  # sont ignorés par Quarto : ce sont les modèles d'articles, pas des pages.
   render:
     - "*.qmd"
     - "blog/**/*.qmd"
@@ -10,7 +8,7 @@ project:
   resources:
     - "assets/js/*.js"
     - "assets/img/*"
-    # gallery photos (Medias → Photos), also the large format  grand .
+    # gallery photos, also the large format  grand .
     - "assets/img/galerie/*"
     # Fichiers joints aux articles (PDF, jeux de données, .bib) référencés dans `links:`.
     - "blog/*/files/*"
@@ -38,14 +36,14 @@ website:
         href: research.qmd
       - text: "Projets"
         href: projects.qmd
-      # « Écrits » regroupe Blog et Essais (sous-onglets en haut des deux pages).
+      # « Écrits » regroupe Blog et Essais
       - text: "Écrits"
         href: blog/index.qmd
       - text: "Médias"
         href: medias.qmd
      # - text: "CV"
       #  href: cv.qmd
-  # Recherche plein texte : l'index search.json sert à la recherche des pages Blog et Essais.
+  # Recherche plein texte 
   search:
     location: navbar
     type: overlay

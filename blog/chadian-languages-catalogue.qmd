@@ -1,7 +1,7 @@
 ---
 title: "127 langues : familles, territoires, vitalité (comment le catalogue de projet Kalam-na a été construit)"
 description: "Combien de langues compte le Tchad, à quelles familles appartiennent-elles, où se parlent-elles, lesquelles sont menacées, et  que savons-nous vraiment de chacune ? Un état des lieux du catalogue, famille par famille, avec ses sources et ses limites."
-project: atlas
+project: kalam-na
 languages-studied: [Langues du Tchad]
 type: note
 lang: fr
@@ -273,7 +273,7 @@ Linguistes, locuteurs, enseignants : si une fiche contient une erreur, si une la
 - Edgar, John. 1991. « First steps toward Proto-Tama ». In M. L. Bender (dir.), *Proceedings of the Fourth Nilo-Saharan Linguistics Colloquium*, 111–131. Hambourg : Helmut Buske.
 - Endangered Languages Catalogue (ElCat). *Endangered Languages Project*. [endangeredlanguages.com](https://endangeredlanguages.com)
 - Hammarström, Harald, Robert Forkel, Martin Haspelmath & Sebastian Bank. 2025. *Glottolog 5.2*. Leipzig : Max Planck Institute for Evolutionary Anthropology. [doi:10.5281/zenodo.15525265](https://doi.org/10.5281/zenodo.15525265)
-- Harane, Abdelaziz. 2025. « [Étude des langues sara du Tchad](langues_sara.qmd) ». Kalam-na.
+- Kalam-na project: « [Étude des langues sara du Tchad](https://kalam-na.org/posts/langues_sara.html) ». Kalam-na.
 - Jakobi, Angelika & Joachim Crass. 2004. *Grammaire du beria (langue saharienne)*. Cologne : Rüdiger Köppe (NISA 18).
 - Lewis, M. Paul & Gary F. Simons. 2010. « Assessing endangerment: expanding Fishman's GIDS ». *Revue roumaine de linguistique* 55 (2) : 103–120.
 - Lionnet, Florian. *Documentation of Laal*, programme DoBeS (Fondation Volkswagen). [dobes.mpi.nl/projects/laal](https://dobes.mpi.nl/projects/laal/language/)

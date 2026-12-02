@@ -1,7 +1,7 @@
 ---
 title: "Trois ans au Deep Learning Indaba, de bénévole à évaluateur"
 description: "Bénévole en 2024, évaluateur des candidatures en 2025, des candidatures et des posters en 2026, puis finaliste du Wangari Maathai Impact Award : ce que le bénévolat au Deep Learning Indaba m'a appris, et ce qu'il a changé pour le travail mené au Tchad."
-type: Article
+type: annonce
 lang: fr
 date: 2026-11-20
 categories: [Réflexions, Langues africaines]
