@@ -20,7 +20,7 @@ description: "Abdel-aziz Harane Abounounou, Ingénieur ML/NLP, fondateur de Chad
 
   <div class="home-main home-text">
     <section aria-label="Présentation">
-      <p class="hp-lead">Je suis ingénieur en apprentissage automatique et chercheur en traitement automatique des langues (NLP) et fondateur de **[Chad AI Network](https://chadainetwork.org)**. Mes travaux portent sur le traitement automatique de la parole et des langues (pour certaines à tradition orale) tchadiennes.</p>
+      <p class="hp-lead">Je suis ingénieur en apprentissage automatique et chercheur en traitement automatique des langues (NLP) et fondateur de <strong><a href="https://chadainetwork.org">Chad AI Network</a></strong>. Mes travaux portent sur le traitement automatique de la parole et des langues (pour certaines à tradition orale) tchadiennes.</p>
       <p>En effet, l’attention des Transformers classiques place tout dans un espace plat. D'où, je travaille sur des modèles définis sur des variétés riemanniennes et hyperboliques (la géométrie non euclidienne), dont la géométrie s’adapte à ce que la langue et la parole ont de hiérarchique et de variable d’un dialecte à l’autre. </p>
       <p> Par aillers, checker <strong><a href="https://kalam-na.org">Kalam-na</a></strong> sur les langues du Tchad ainsi que l’<a href="https://kalam-na.org/langues.html">Atlas linguistique du Tchad</a> qui recense les langues du pays, leur localisation, leur vitalité et leur nombre approximatif de locuteurs.</p>
       <p class="hp-note">Ici, je partage ce que j’apprends en le faisant : des <a href="blog/index.html">tutoriels et notes</a> sur l'IA et le génie logiciel et des <a href="essais/index.html">essais</a> sur notre monde.</p>
@@ -34,7 +34,7 @@ description: "Abdel-aziz Harane Abounounou, Ingénieur ML/NLP, fondateur de Chad
 
     <section aria-labelledby="principes"> <!--communaute-->
       <h2 id="principes">Communauté</h2>
-      <p>J’ai fondé <a href="https://chadainetwork.org" target="_blank" rel="noopener">**Chad AI Network**</a>, qui réunit plus de 200 membres et IndabaX Chad, dont la première édition s’est tenue à N’Djaména (Tchad) en octobre 2024. Plus de 350 personnes ont été reunies, ... ont pu, donc partagé des expériences, collaboré et mentoré...</p>
+      <p>J’ai fondé <strong><a href="https://chadainetwork.org" target="_blank" rel="noopener">Chad AI Network</a></strong>, qui réunit plus de 200 membres et IndabaX Chad, dont la première édition s’est tenue à N’Djaména (Tchad) en octobre 2024. Plus de 350 personnes ont été reunies, ... ont pu, donc partagé des expériences, collaboré et mentoré...</p>
       <p>Au <a href="https://deeplearningindaba.com" target="_blank" rel="noopener">Deep Learning Indaba</a>, j’ai été bénévole en 2024, évaluateur des candidatures en 2025, puis des candidatures et des posters en 2026. En même temps, j’ai été finaliste du <a href="medias.html#distinctions">Wangari Maathai Impact Award 2026 & Africa AI 100</a> pour Kalam-na et Chad AI Network.</p>     
     </section>
   </div>
